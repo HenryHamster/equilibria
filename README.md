@@ -38,4 +38,4 @@ Prints each player's gain and value.
 
 ## License
 
-TBD
+Data (`solutions/`, `results.jsonl`): CC BY 4.0, see `LICENSE-DATA`. Code (`verify.py`): MIT, see `LICENSE`.
