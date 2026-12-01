@@ -1,6 +1,6 @@
 """Check a strategy profile with OpenSpiel's own best response.
 
-  python verify.py <solution.json> [--cpp]
+  python verify.py <solution.json[.gz]> [--cpp]
 
 The file gives, for every information state of the game, the probability of each legal action. This script
 loads the game in OpenSpiel, checks that the file covers every information state with a valid distribution,
@@ -8,13 +8,13 @@ and prints each player's gain from switching to a best response (OpenSpiel's nas
 and each player's expected value. A Nash equilibrium has every gain equal to 0. Needs only open_spiel and numpy.
 --cpp uses OpenSpiel's C++ best response (faster on the larger games).
 """
-import sys, json, time
+import sys, json, time, gzip
 import numpy as np
 import pyspiel
 from open_spiel.python import policy as policy_lib
 from open_spiel.python.algorithms import exploitability, expected_game_score
 
-doc = json.load(open(sys.argv[1]))
+doc = json.load(gzip.open(sys.argv[1], "rt") if sys.argv[1].endswith(".gz") else open(sys.argv[1]))
 name = doc["game"]
 game = pyspiel.load_game_as_turn_based(name) if doc["load_as_turn_based"] else pyspiel.load_game(name)
 pol = policy_lib.TabularPolicy(game)

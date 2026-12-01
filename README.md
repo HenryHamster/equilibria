@@ -1,7 +1,7 @@
 # Exact Nash equilibria for multiplayer OpenSpiel games
 
-Nash equilibria of ten 3- to 6-player games, each with a largest best-response gain of at most 1e-9, checked with
-OpenSpiel's own best response.
+Nash equilibria of fifteen 3- to 7-player games, each with a largest best-response gain of at most 1e-9, checked
+against a best response on the original OpenSpiel game.
 
 | File | Game | Info states | Largest gain |
 | :--- | :--- | ---: | ---: |
@@ -15,6 +15,14 @@ OpenSpiel's own best response.
 | `goofspiel_3p_4cards.json` | Goofspiel, 3 players, 4 cards | 414 | 6.3e-10 |
 | `goofspiel_3p_5cards.json` | Goofspiel, 3 players, 5 cards | 7,506 | 9.6e-10 |
 | `goofspiel_4p_4cards.json` | Goofspiel, 4 players, 4 cards | 812 | 8.8e-10 |
+| `kuhn_7p.json` | Kuhn, 7 players | 3,584 | 4.3e-10 * |
+| `sealed_auction_3p.json` | First-price sealed-bid auction, 3 players | 30 | 7.0e-11 |
+| `sealed_auction_4p.json` | First-price sealed-bid auction, 4 players | 40 | 6.8e-10 |
+| `oh_hell_3p_2suits_3cards.json` | Oh Hell, 3 players, 2 suits of 3 cards | 8,280 | 3.8e-11 |
+| `colored_trails_3p.json.gz` | Colored Trails, 3 players | 417,611 | 7.3e-10 * |
+
+\* Checked with `verify_stream.py`: OpenSpiel's `nash_conv` keeps every history in memory and does not fit for
+these. On the smaller games the two checks agree to about 1e-12.
 
 Each file stores its exact OpenSpiel game string. Per-player gains and values are in `results.jsonl`.
 
@@ -32,10 +40,11 @@ Every information state is included. Probabilities are full double precision; ro
 ```sh
 pip install open_spiel numpy
 python verify.py solutions/leduc_3p.json [--cpp]
+python verify_stream.py solutions/colored_trails_3p.json.gz
 ```
 
-Prints each player's gain and value.
+Each prints each player's gain and value. Both read `.json` or `.json.gz`.
 
 ## License
 
-Data (`solutions/`, `results.jsonl`): CC BY 4.0, see `LICENSE-DATA`. Code (`verify.py`): MIT, see `LICENSE`.
+Data (`solutions/`, `results.jsonl`): CC BY 4.0, see `LICENSE-DATA`. Code (`verify.py`, `verify_stream.py`): MIT, see `LICENSE`.
