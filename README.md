@@ -1,5 +1,7 @@
 # Exact Nash equilibria for multiplayer OpenSpiel games
 
+Writeup: [Perfect solutions for 3-p Leduc Poker (and more)](https://henryhamster.github.io/writing/solver)
+
 Nash equilibria of sixteen 3- to 7-player games, each with a largest best-response gain of at most 1e-9, checked
 against a best response on the original OpenSpiel game.
 
