@@ -1,6 +1,6 @@
 # Exact Nash equilibria for multiplayer OpenSpiel games
 
-Nash equilibria of fifteen 3- to 7-player games, each with a largest best-response gain of at most 1e-9, checked
+Nash equilibria of sixteen 3- to 7-player games, each with a largest best-response gain of at most 1e-9, checked
 against a best response on the original OpenSpiel game.
 
 | File | Game | Info states | Largest gain |
@@ -20,6 +20,7 @@ against a best response on the original OpenSpiel game.
 | `sealed_auction_4p.json` | First-price sealed-bid auction, 4 players | 40 | 6.8e-10 |
 | `oh_hell_3p_2suits_3cards.json` | Oh Hell, 3 players, 2 suits of 3 cards | 8,280 | 3.8e-11 |
 | `colored_trails_3p.json.gz` | Colored Trails, 3 players | 417,611 | 7.3e-10 * |
+| `goofspiel_4p_5cards.json` | Goofspiel, 4 players, 5 cards | 18,152 | 9.99e-10 * |
 
 \* Checked with `verify_stream.py`: OpenSpiel's `nash_conv` keeps every history in memory and does not fit for
 these. On the smaller games the two checks agree to about 1e-12.
