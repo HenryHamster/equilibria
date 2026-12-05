@@ -1,4 +1,4 @@
-# Exact Nash equilibria for multiplayer OpenSpiel games
+# Exact Nash equilibria for 3-player Leduc poker and more
 
 Writeup: [Perfect solutions for 3-p Leduc Poker (and more)](https://henryhamster.github.io/writing/solver)
 
@@ -11,13 +11,13 @@ against a best response on the original OpenSpiel game.
 | `kuhn_4p.json` | Kuhn, 4 players | 160 | 4.0e-10 |
 | `kuhn_5p.json` | Kuhn, 5 players | 480 | 3.3e-10 |
 | `kuhn_6p.json` | Kuhn, 6 players | 1,344 | 3.4e-11 |
+| `kuhn_7p.json` | Kuhn, 7 players | 3,584 | 4.3e-10 * |
 | `leduc_3p.json` | Leduc, 3 players | 25,800 | 3.9e-10 |
 | `leduc_3p_5ranks.json` | Leduc, 3 players, 5 ranks | 41,370 | 2.8e-10 |
 | `leduc_3p_6ranks.json` | Leduc, 3 players, 6 ranks | 60,588 | 3.6e-10 |
 | `goofspiel_3p_4cards.json` | Goofspiel, 3 players, 4 cards | 414 | 6.3e-10 |
 | `goofspiel_3p_5cards.json` | Goofspiel, 3 players, 5 cards | 7,506 | 9.6e-10 |
 | `goofspiel_4p_4cards.json` | Goofspiel, 4 players, 4 cards | 812 | 8.8e-10 |
-| `kuhn_7p.json` | Kuhn, 7 players | 3,584 | 4.3e-10 * |
 | `sealed_auction_3p.json` | First-price sealed-bid auction, 3 players | 30 | 7.0e-11 |
 | `sealed_auction_4p.json` | First-price sealed-bid auction, 4 players | 40 | 6.8e-10 |
 | `oh_hell_3p_2suits_3cards.json` | Oh Hell, 3 players, 2 suits of 3 cards | 8,280 | 3.8e-11 |

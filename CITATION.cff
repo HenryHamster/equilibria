@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use these equilibria, please cite them.
+title: "Exact Nash equilibria for 3-player Leduc poker and other multiplayer games"
+authors:
+  - family-names: Shen
+    given-names: Li-huan
+    alias: HenryHamster
+repository-code: "https://github.com/HenryHamster/equilibria"
+url: "https://henryhamster.github.io/writing/solver"
+license: CC-BY-4.0
+date-released: "2026-11-29"
+keywords:
+  - Leduc poker
+  - Nash equilibrium
+  - multiplayer games
+  - OpenSpiel
